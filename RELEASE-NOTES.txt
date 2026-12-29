@@ -1,0 +1,8 @@
+DCIT 201 ASSIGNMENT 2
+Release: 1.0
+Status: Completed
+
+The project implements the four fundamental principles of
+Object-Oriented Programming using PHP.
+
+All four question programs were executed successfully.
