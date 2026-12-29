@@ -233,3 +233,30 @@ This assignment provided practical experience with the four fundamental principl
 Through the four independent programs, encapsulation, inheritance, polymorphism, and abstraction were implemented and tested.
 
 The project also strengthened understanding of classes, objects, constructors, interfaces, traits, access modifiers, inheritance hierarchies, exception handling, and code reuse.
+
+Final Testing Results
+
+All four PHP questions were executed successfully using PHP 8.4.29.
+
+ Encapsulation
+- Successfully added valid student scores.
+- Rejected invalid scores and duplicate courses.
+- Calculated the correct average.
+- Tested private and readonly property protection.
+
+ Inheritance
+- Successfully created food and electronic products.
+- Tested inheritance across Product, ElectronicItem and SmartPhone.
+- Tested expiry dates and product discounts.
+
+ Polymorphism
+- Successfully tested Mobile Money, Card, Cash and Bank Transfer payments.
+- Verified transaction fees and totals.
+- Tested invalid mobile money phone numbers.
+
+ Abstraction
+- Successfully generated CSV and Markdown reports.
+- Tested file extensions and abstract class restrictions.
+- Confirmed that both reports contain three student records.
+
+All four questions completed their runtime tests successfully.
