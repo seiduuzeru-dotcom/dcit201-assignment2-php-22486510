@@ -1,0 +1,14 @@
+PROJECT: DCIT 201 ASSIGNMENT 2
+STUDENT: Uzair Seidu
+STUDENT ID: 22486510
+LANGUAGE: PHP
+PHP VERSION: 8.4.29
+
+OOP PRINCIPLES IMPLEMENTED:
+1. Encapsulation
+2. Inheritance
+3. Polymorphism
+4. Abstraction
+
+TESTING:
+All four question index.php files executed successfully.
